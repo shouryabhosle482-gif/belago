@@ -78,3 +78,42 @@ async function loadHomeContent() {
 }
 
 loadHomeContent();
+
+
+// BELAGO homepage interactions and accessible reveal animations.
+(function enhanceHomeExperience() {
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const searchTargets = [
+    ['homeSearchForm', 'homeSearchInput'],
+    ['mobileSearchForm', 'mobileSearchInput']
+  ];
+  searchTargets.forEach(([formId, inputId]) => {
+    const form = document.getElementById(formId);
+    const input = document.getElementById(inputId);
+    if (!form || !input) return;
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const query = input.value.trim();
+      window.location.href = query ? '/explore?q=' + encodeURIComponent(query) : '/explore';
+    });
+  });
+
+  const revealItems = document.querySelectorAll('.reveal-section');
+  if (reducedMotion || !('IntersectionObserver' in window)) {
+    revealItems.forEach((item) => item.classList.add('is-visible'));
+  } else {
+    const observer = new IntersectionObserver((entries, currentObserver) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          currentObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
+    revealItems.forEach((item) => observer.observe(item));
+  }
+
+  document.querySelectorAll('.hero-visual, .hero-copy').forEach((item) => {
+    item.classList.add('motion-ready');
+  });
+})();
