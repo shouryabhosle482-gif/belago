@@ -64,7 +64,7 @@ sellForm?.addEventListener('submit', async (event) => {
   };
 
   try {
-    const response = await fetch('/api/listings', {
+    const response = await fetch('https://belago.onrender.com/api/listings', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
