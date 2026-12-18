@@ -5,11 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>BELAGO | Your Campus. Your Marketplace.</title>
     <meta name="description" content="BELAGO student marketplace for campus buying, selling and discovering student essentials in Belagavi." />
-    <meta name="theme-color" content="#101110" />
+    <meta name="theme-color" content="#050909" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/css/style.css" />
   </head>
   <body>
@@ -94,28 +94,45 @@
     </header>
 
     <main class="shop-home">
-      <section class="hero-showcase">
+      <section class="hero-showcase hero-showcase--premium">
+        <div class="hero-orb hero-orb--one" aria-hidden="true"></div>
+        <div class="hero-orb hero-orb--two" aria-hidden="true"></div>
         <div class="container hero-layout">
-          <div class="promo-spotlight">
-            <div class="promo-badge">BELAGO Student Marketplace</div>
-            <h1>Find what you need for campus life.</h1>
-            <p>Smart deals on books, notes, laptops, gadgets, hostel essentials and everything in between—straight from students in Belagavi.</p>
-
+          <div class="promo-spotlight hero-copy">
+            <div class="promo-badge"><span class="live-dot"></span> MADE FOR STUDENT LIFE</div>
+            <h1><span class="hero-headline-line"><span>Everything</span> <span>students</span> <span>need.</span></span><span class="hero-headline-line hero-headline-accent"><span>All in</span> <span>one</span> <span>place.</span></span></h1>
+            <p>Discover student deals, find your next PG, sell old books and explore opportunities around you.</p>
             <div class="hero-actions">
-              <a href="/explore" class="btn btn-primary">Explore Marketplace</a>
-              <a href="/sell" class="btn btn-secondary">Sell an Item</a>
+              <a href="/explore" class="btn btn-primary">Explore Marketplace <span aria-hidden="true">↗</span></a>
+              <a href="/sell" class="btn btn-secondary">Start Selling</a>
             </div>
+            <div class="hero-proof"><span class="proof-avatars"><i>🎓</i><i>📚</i><i>✨</i></span><span>One campus community. Countless possibilities.</span></div>
           </div>
-
+          <div class="hero-visual" aria-label="Illustration of student marketplace items">
+            <div class="hero-visual-glow"></div>
+            <div class="hero-phone">
+              <div class="phone-top"><span></span><span></span><span></span></div>
+              <div class="phone-brand"><b>B</b> BELAGO <small>campus marketplace</small></div>
+              <div class="phone-search">⌕ <span>Find your next great deal</span></div>
+              <div class="phone-feature"><div class="phone-feature-art">📚</div><div><small>STUDENT PICK</small><strong>Study essentials</strong><em>From ₹199</em></div></div>
+              <div class="phone-mini-grid"><span>🏠<small>PG & rooms</small></span><span>💼<small>Part-time</small></span><span>🎟️<small>Events</small></span></div>
+              <div class="phone-bottom"><i></i><i></i><i></i><i></i></div>
+            </div>
+            <div class="float-object float-book"><span>📚</span><b>Books & notes</b><small>Good finds, better prices</small></div>
+            <div class="float-object float-bag"><span>🛍️</span><b>Campus finds</b><small>Discover something new</small></div>
+            <div class="float-chip float-chip--lime">✦ STUDENT EXCLUSIVE</div>
+            <div class="float-chip float-chip--mint">↗ Sell in minutes</div>
+            <div class="hero-spark hero-spark--one">✳</div><div class="hero-spark hero-spark--two">✦</div>
+          </div>
         </div>
       </section>
 
-      <section class="categories-section">
+      <section class="categories-section reveal-section">
         <div class="container">
           <div class="section-head split-head">
             <div>
               <p class="eyebrow">SHOP BY CATEGORY</p>
-              <h2>Browse campus essentials</h2>
+              <h2>Find your corner of campus life.</h2>
             </div>
             <a href="/explore" class="text-link">Explore all →</a>
           </div>
@@ -123,41 +140,37 @@
         </div>
       </section>
 
-      <section class="shelf-section">
+      <section class="shelf-section reveal-section">
         <div class="container">
           <div class="section-head split-head">
             <div>
               <p class="eyebrow">EXPLORE YOUR CAMPUS</p>
-              <h2>Popular student picks</h2>
+              <h2>Trending around campus.</h2>
             </div>
             <a href="/explore" class="text-link">See more →</a>
           </div>
-          <div class="empty-shelf">
-            <h3>No listings yet.</h3>
-            <p>Be the first to list something on BELAGO.</p>
-            <a href="/sell" class="btn btn-primary">Create Listing</a>
+          <div class="listing-grid" id="featuredListings">
+            <div class="empty-shelf listing-empty"><h3>Fresh finds are on the way.</h3><p>Be the first to discover what students are listing.</p><a href="/sell" class="btn btn-primary">Create a listing</a></div>
           </div>
         </div>
       </section>
 
-      <section class="shelf-section shelf-alt">
+      <section class="shelf-section shelf-alt reveal-section">
         <div class="container">
           <div class="section-head split-head">
             <div>
               <p class="eyebrow">NEW ARRIVALS</p>
-              <h2>Fresh listings from your campus network</h2>
+              <h2>Just landed on BELAGO.</h2>
             </div>
             <a href="/explore" class="btn btn-secondary">Browse all</a>
           </div>
-          <div class="empty-shelf empty-shelf--soft">
-            <h3>Nothing listed yet.</h3>
-            <p>Start the marketplace by posting your first item for students to discover.</p>
-            <a href="/sell" class="btn btn-primary">Sell on BELAGO</a>
+          <div class="listing-grid" id="recentListings">
+            <div class="empty-shelf empty-shelf--soft listing-empty"><h3>Your campus. Your next great find.</h3><p>New student listings will appear here as they go live.</p><a href="/explore" class="btn btn-secondary">Explore marketplace</a></div>
           </div>
         </div>
       </section>
 
-      <section class="trust-section">
+      <section class="trust-section reveal-section">
         <div class="container">
           <div class="trust-grid">
             <article class="feature-box">
@@ -176,7 +189,7 @@
         </div>
       </section>
 
-      <section class="cta-section">
+      <section class="cta-section reveal-section">
         <div class="container cta-box">
           <div>
             <p class="eyebrow">SELL WITH BELAGO</p>
