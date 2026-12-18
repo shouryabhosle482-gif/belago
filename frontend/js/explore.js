@@ -1,4 +1,4 @@
-const apiBase = '/api';
+const apiBase = 'https://belago.onrender.com/api';
 
 const params = new URLSearchParams(window.location.search);
 const preselectedCategory = params.get('category') || 'all';
