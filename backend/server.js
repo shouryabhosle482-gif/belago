@@ -12,6 +12,8 @@ const rateLimit = require('express-rate-limit');
 const { Server } = require('socket.io');
 
 const app = express();
+// Render runs BELAGO behind a trusted reverse proxy.
+app.set('trust proxy', 1);
 const server = http.createServer(app);
 const io = new Server(server, { cors: { origin: '*', methods: ['GET', 'POST'] } });
 
