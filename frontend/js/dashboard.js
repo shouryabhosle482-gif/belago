@@ -7,7 +7,7 @@ if (!token) {
 async function loadDashboard() {
   if (!token) return;
   try {
-    const response = await fetch('/api/dashboard', {
+    const response = await fetch('https://belago.onrender.com/api/dashboard', {
       headers: { Authorization: `Bearer ${token}` }
     });
     const data = await response.json();
