@@ -2612,3 +2612,20 @@ body { overflow-x: clip; background: radial-gradient(ellipse at 50% -18%, rgba(8
   *,*::before,*::after { scroll-behavior:auto !important; animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
   .reveal-section { opacity:1; transform:none; }
 }
+
+/* Word-by-word headline and logo entrance */
+.site-header .brand { animation: logo-pop .72s .08s cubic-bezier(.2,.8,.2,1) both; }
+.promo-spotlight h1 .hero-headline-line { display:block; color:inherit; }
+.promo-spotlight h1 .hero-headline-accent { color:var(--accent); }
+.promo-spotlight h1 .hero-headline-line > span { display:inline-block; animation:word-in .62s cubic-bezier(.2,.8,.2,1) both; }
+.promo-spotlight h1 .hero-headline-line > span:nth-child(1) { animation-delay:.2s; }
+.promo-spotlight h1 .hero-headline-line > span:nth-child(2) { animation-delay:.32s; }
+.promo-spotlight h1 .hero-headline-line > span:nth-child(3) { animation-delay:.44s; }
+.promo-spotlight h1 .hero-headline-accent > span:nth-child(1) { animation-delay:.56s; }
+.promo-spotlight h1 .hero-headline-accent > span:nth-child(2) { animation-delay:.68s; }
+.promo-spotlight h1 .hero-headline-accent > span:nth-child(3) { animation-delay:.8s; }
+@keyframes logo-pop { from {opacity:0;transform:translateY(-9px) scale(.92)} to {opacity:1;transform:translateY(0) scale(1)} }
+@keyframes word-in { from {opacity:0;transform:translateY(18px);filter:blur(5px)} to {opacity:1;transform:translateY(0);filter:blur(0)} }
+@media (prefers-reduced-motion: reduce) {
+  .site-header .brand,.promo-spotlight h1 .hero-headline-line > span { animation:none !important; }
+}
