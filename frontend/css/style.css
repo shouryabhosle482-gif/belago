@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap');
 :root {
   --bg: #050909;
   --bg-soft: #0B1413;
@@ -2636,7 +2637,6 @@ body { overflow-x: clip; background: radial-gradient(ellipse at 50% -18%, rgba(8
    BELAGO DESIGN SYSTEM — mobile-first product experience
    Shared tokens and components for every public page.
    ========================================================= */
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap');
 
 :root {
   color-scheme: dark;
