@@ -2911,3 +2911,14 @@ textarea { resize: vertical; }
 @media (prefers-reduced-motion: reduce) {
   *,*::before,*::after { scroll-behavior:auto !important; animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
 }
+
+@media (max-width:760px) {
+  .header-main { min-height:58px; padding:10px 0; gap:10px; flex-wrap:wrap; }
+  .header-main .delivery-box,.header-main .header-search { display:none; }
+  .header-main .header-tools { margin-left:auto; gap:12px; }
+  .header-main .header-tools .header-link { font-size:.78rem; }
+  .header-main .header-tools .header-btn { min-height:38px; padding:0 13px; }
+  .nav-wrap { min-height:58px; }
+  .nav-wrap .nav-actions { gap:12px; }
+  .nav-wrap .nav-link { font-size:.78rem; }
+}
