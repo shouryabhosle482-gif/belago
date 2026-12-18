@@ -1,4 +1,4 @@
-const apiBase = '/api';
+const apiBase = 'https://belago.onrender.com/api';
 
 document.getElementById('year').textContent = new Date().getFullYear();
 
