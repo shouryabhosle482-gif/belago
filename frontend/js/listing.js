@@ -6,7 +6,7 @@ async function loadListingDetail() {
   if (!id || !detailContainer) return;
 
   try {
-    const response = await fetch(`/api/listings/${id}`);
+    const response = await fetch(`https://belago.onrender.com/api/listings/${id}`);
     if (!response.ok) throw new Error('Listing not found');
     const data = await response.json();
     const item = data.item;
